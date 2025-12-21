@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#064e3b;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="450" fill="url(#bg2)" />
+  
+  <!-- Particles/Nodes -->
+  <g fill="#2dd4bf" opacity="0.6">
+    <circle cx="100" cy="100" r="4" />
+    <circle cx="700" cy="350" r="4" />
+    <circle cx="200" cy="380" r="4" />
+    <circle cx="600" cy="80" r="4" />
+  </g>
+  
+  <!-- Pulse Line (Healthcare) -->
+  <path d="M 0 225 H 200 L 230 150 L 260 300 L 290 225 H 510 L 540 150 L 570 300 L 600 225 H 800" 
+        fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.5"/>
+
+  <!-- Central Hub -->
+  <circle cx="400" cy="225" r="80" fill="#1e293b" stroke="#2dd4bf" stroke-width="3" />
+  <path d="M 370 225 H 430 M 400 195 V 255" fill="none" stroke="#2dd4bf" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Connecting Lines -->
+  <path d="M 400 145 V 50 M 400 305 V 400 M 320 225 H 150 M 480 225 H 650" 
+        fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="5 5" opacity="0.4"/>
+
+  <!-- Icons for Sources -->
+  <rect x="100" y="200" width="50" height="50" rx="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <text x="125" y="230" font-family="sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">IoT</text>
+  
+  <rect x="650" y="200" width="50" height="50" rx="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+  <text x="675" y="230" font-family="sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">EHR</text>
+
+  <!-- Text -->
+  <text x="50%" y="380" font-family="sans-serif" font-size="24" fill="#cbd5e1" text-anchor="middle" letter-spacing="2">PATIENT DATA INTEGRATION</text>
+  <text x="50%" y="410" font-family="sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">HIPAA COMPLIANT • REAL-TIME • SECURE</text>
+</svg>
