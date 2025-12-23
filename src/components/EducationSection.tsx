@@ -7,57 +7,57 @@ const EducationSection = () => {
     {
       degree: "Master of Science",
       field: "Computer Science",
-      institution: "University of Central Missouri",
-      location: "Missouri, USA",
-      year: "Jan 2023 - May 2024",
+      institution: "University of Bridgeport",
+      location: "Bridgeport, CT",
+      year: "Aug 2023 - Dec 2025",
       grade: "",
       description:
-        "Focused on Cloud Computing, Distributed Systems, and DevOps practices. Gained expertise in cloud architecture, automation, and containerization.",
+        "Focused on Data Science, Machine Learning, and Advanced Analytics. Gained expertise in statistical modeling, predictive analytics, and data-driven decision making.",
       icon: "🎓"
     },
     {
-      degree: "Bachelor of Science",
-      field: "Computer Science",
-      institution: "Annamacharya Institute of Technology",
-      location: "Rajampet, India",
-      year: "Aug 2017 - Jun 2021",
+      degree: "Bachelor of Technology",
+      field: "Electronics & Communication Engineering",
+      institution: "Jawaharlal Nehru Technological University",
+      location: "Kakinada, India",
+      year: "Sep 2017 - Jul 2021",
       grade: "",
       description:
-        "Foundational studies in computer science, software engineering, and programming with strong focus on system design.",
+        "Foundational studies in engineering principles, programming, and analytical thinking with strong focus on problem-solving and technical skills.",
       icon: "📊"
     },
   ];
 
   const certifications = [
     {
-      title: "Continuous Integration and Continuous Deployment",
-      issuer: "LinkedIn Learning",
-      badge: "🔄",
-      skills: ["CI/CD", "Jenkins", "Azure Pipelines", "Automation"]
-    },
-    {
-      title: "Docker and Kubernetes for Developers",
+      title: "IBM Data Science Professional Certificate",
       issuer: "Coursera",
-      badge: "🐳",
-      skills: ["Docker", "Kubernetes", "Containerization", "Orchestration"]
+      badge: "🎓",
+      skills: ["Python", "Machine Learning", "Data Analysis", "SQL"]
     },
     {
-      title: "DevOps Foundations: Lean and Agile",
-      issuer: "LinkedIn Learning",
-      badge: "⚙️",
-      skills: ["DevOps", "Agile", "Lean", "Continuous Improvement"]
-    },
-    {
-      title: "Cloud Infrastructure and Services",
+      title: "Machine Learning Specialization",
       issuer: "Coursera",
-      badge: "☁️",
-      skills: ["Cloud Architecture", "Azure", "AWS", "Infrastructure"]
+      badge: "🤖",
+      skills: ["Supervised Learning", "Neural Networks", "ML Algorithms", "TensorFlow"]
     },
     {
-      title: "Monitoring and Observability with Prometheus and Grafana",
+      title: "SQL for Data Science",
+      issuer: "Coursera",
+      badge: "🗄️",
+      skills: ["SQL", "Database Queries", "Data Manipulation", "PostgreSQL"]
+    },
+    {
+      title: "Applied Data Science with Python",
+      issuer: "Coursera",
+      badge: "🐍",
+      skills: ["Python", "Pandas", "NumPy", "Data Visualization"]
+    },
+    {
+      title: "Data Visualization with Power BI",
       issuer: "LinkedIn Learning",
       badge: "📊",
-      skills: ["Prometheus", "Grafana", "Monitoring", "Observability"]
+      skills: ["Power BI", "DAX", "Data Modeling", "Dashboards"]
     }
   ];
 
@@ -86,7 +86,7 @@ const EducationSection = () => {
           </h2>
           <div className="w-20 h-1 bg-gradient-orange-glow rounded-full mx-auto mb-6"></div>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Academic achievements and professional certifications in Cloud Computing, DevOps, and Infrastructure Automation
+            Academic achievements and professional certifications in Data Science, Machine Learning, and Analytics
           </p>
         </div>
 
@@ -218,8 +218,8 @@ const EducationSection = () => {
                 Continuous Learning
               </h4>
               <p className="text-muted-foreground text-sm">
-                Dedicated to expanding my expertise in cloud platforms, DevOps automation,
-                and infrastructure security through hands-on projects and industry
+                Dedicated to expanding my expertise in data science, machine learning,
+                and statistical analysis through hands-on projects and industry
                 certifications.
               </p>
             </div>

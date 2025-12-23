@@ -22,21 +22,21 @@ const ContactSection = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "anushayelama1@gmail.com",
-      href: "mailto:anushayelama1@gmail.com",
+      value: "pondrakeerthi@gmail.com",
+      href: "mailto:pondrakeerthi@gmail.com",
       color: "brand-orange-bright"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (980) 895-1248",
-      // href: "tel:+19808951248",
+      value: "+1 (475) 243-4030",
+      // href: "tel:+14752434030",
       color: "brand-purple"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "Indianapolis, IN",
+      value: "Bridgeport, CT",
       // href: "#",
       color: "golden"
     }
@@ -46,21 +46,15 @@ const ContactSection = () => {
     {
       icon: Github,
       label: "GitHub",
-      // href: "https://github.com/sowmyamogireddy", // from resume
+      href: "https://github.com/keerthipriya",
       color: "text-foreground hover:text-brand-orange-bright"
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/anusha-yelama",
+      href: "https://www.linkedin.com/in/keerthi-priya-pondra",
       color: "text-foreground hover:text-brand-orange-bright"
     },
-    // {
-    //   icon: Twitter,
-    //   label: "Twitter",
-    //   href: "https://twitter.com/sowmyamogi", // if provided in resume
-    //   color: "text-foreground hover:text-brand-orange-bright"
-    // }
   ];
 
   return (
@@ -238,7 +232,7 @@ const ContactSection = () => {
               <div className="w-4 h-4 bg-green-500 rounded-full mx-auto mb-3 animate-pulse"></div>
               <h4 className="font-bold text-foreground mb-2">Available for New Projects</h4>
               <p className="text-muted-foreground text-sm">
-                Currently accepting new Cloud, DevOps, and Infrastructure Automation projects
+                Currently accepting new Data Science, Machine Learning, and Analytics projects
               </p>
             </div>
           </div>
@@ -251,8 +245,8 @@ const ContactSection = () => {
               Ready to Start Your Project?
             </h3>
             <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-              Whether you need to build secure cloud infrastructure or automate your delivery pipelines,
-              I am equipped to transform your operations with scalable DevOps solutions and cloud-native architectures.
+              Whether you need data analysis, predictive modeling, or machine learning solutions,
+              I am equipped to transform your data into actionable insights with scalable analytics solutions and data-driven strategies.
             </p>
             {/* <Button variant="hero" size="lg" className="group">
               <Mail className="w-5 h-5 mr-2" />

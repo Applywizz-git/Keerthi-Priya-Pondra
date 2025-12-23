@@ -7,7 +7,7 @@ import profileImage from "/profile.jpg";
 
 const HeroSection = () => {
   const [text, setText] = useState("");
-  const fullText = "Anusha Yelama";
+  const fullText = "Keerthi Priya Pondra";
   const [showContent, setShowContent] = useState(false);
 
   useEffect(() => {
@@ -63,67 +63,63 @@ const HeroSection = () => {
                 Open to New Opportunities
               </div>
 
-             
+
               <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-  <span className="block text-foreground">Hello, I'm</span>
-  <span className="block bg-gradient-text bg-clip-text text-transparent min-h-[1.2em] leading-[1.3]">
-    <span>{text}</span>
-    <span className="animate-blink">|</span>
-  </span>
-</h1>
+                <span className="block text-foreground">Hello, I'm</span>
+                <span className="block bg-gradient-text bg-clip-text text-transparent min-h-[1.2em] leading-[1.3]">
+                  <span>{text}</span>
+                  <span className="animate-blink">|</span>
+                </span>
+              </h1>
 
               <div
-                className={`space-y-4 transition-all duration-1000 ${
-                  showContent
-                    ? "opacity-100 translate-y-0"
-                    : "opacity-0 translate-y-8"
-                }`}
+                className={`space-y-4 transition-all duration-1000 ${showContent
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 translate-y-8"
+                  }`}
               >
                 <span></span>
                 <p className="text-xl lg:text-2xl text-muted-foreground font-medium">
-                  Cloud & DevOps Engineer
+                  Data Scientist
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                Results-driven Cloud & DevOps Engineer with 3+ years of experience automating and securing multi-cloud
-                environments across healthcare and financial domains. Specialized in{" "}
+                  Data Scientist with 2+ years of experience in exploratory analysis, data preparation, and building machine learning models for classification and regression tasks. Skilled in{" "}
                   <span className="text-brand-orange-bright font-semibold">
-                    Azure
+                    Python
                   </span>
                   ,{" "}
                   <span className="text-brand-orange-bright font-semibold">
-                    AWS
+                    SQL
                   </span>
                   ,{" "}
                   <span className="text-brand-orange-bright font-semibold">
-                    Terraform
+                    Pandas
                   </span>
                   , and{" "}
                   <span className="text-brand-orange-bright font-semibold">
-                    Kubernetes
+                    Scikit-learn
                   </span>{" "}
-                  for building scalable, compliant, and cost-efficient systems with strong focus on HIPAA and SOX compliance.
+                  for feature engineering, model development, and evaluation using metrics such as ROC-AUC and F1.
                 </p>
               </div>
             </div>
 
             {/* Quick Info Cards */}
             <div
-              className={`grid grid-cols-1 md:grid-cols-3 gap-4 transition-all duration-1000 delay-500 ${
-                showContent
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-8"
-              }`}
+              className={`grid grid-cols-1 md:grid-cols-3 gap-4 transition-all duration-1000 delay-500 ${showContent
+                ? "opacity-100 translate-y-0"
+                : "opacity-0 translate-y-8"
+                }`}
             >
-          
+
             </div>
 
             {/* Action Buttons */}
             <div
-              className={`flex flex-col sm:flex-row gap-4 transition-all duration-1000 delay-700 ${
-                showContent
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-8"
-              }`}
+              className={`flex flex-col sm:flex-row gap-4 transition-all duration-1000 delay-700 ${showContent
+                ? "opacity-100 translate-y-0"
+                : "opacity-0 translate-y-8"
+                }`}
             >
               <Button
                 variant="hero"
@@ -134,15 +130,15 @@ const HeroSection = () => {
                 <span className="relative z-10">View My Work</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-brand-orange-bright to-brand-orange scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
               </Button>
-              <a href="RESUME_ANUSHA_YELAMA.pdf" download> <Button
+              <a href="public/AWL-4201-10122025-0243-resume_keerthi-priya-pondra_ds.pdf" download> <Button
                 variant="outline"
                 size="lg"
                 className="group border-brand-orange-bright text-brand-orange-bright hover:bg-brand-orange-bright hover:text-white transition-all duration-300"
               >
-               
+
                 <Download className="w-4 h-4 mr-2 group-hover:animate-bounce" />
                 Download CV
-              
+
               </Button>
               </a>
             </div>
@@ -150,11 +146,10 @@ const HeroSection = () => {
 
           {/* Right Image */}
           <div
-            className={`relative transition-all duration-500 delay-300 ${
-              showContent
-                ? "opacity-100 translate-x-0"
-                : "opacity-0 translate-x-8"
-            }`}
+            className={`relative transition-all duration-500 delay-300 ${showContent
+              ? "opacity-100 translate-x-0"
+              : "opacity-0 translate-x-8"
+              }`}
           >
             <div className="relative">
               {/* 3D Background Effects */}
@@ -162,36 +157,36 @@ const HeroSection = () => {
               <div className="absolute -top-6 -right-6 w-32 h-32 bg-brand-purple rounded-full opacity-20 animate-float"></div>
               <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-brand-orange-bright rounded-full opacity-30 animate-float-reverse"></div>
 
-             {/* Profile Image Container */}
-<div className="relative bg-gradient-to-br from-white to-cream rounded-3xl p-2 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-2 hover:rotate-1 max-w-[320px] mx-auto">
-  <div className="rounded-2xl overflow-hidden relative group">
-    <img
-      src={profileImage}
-      alt="Anusha Yelama - Cloud & DevOps Engineer"
-      className="w-full h-[380px] object-cover object-center group-hover:scale-110 transition-transform duration-500"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-brand-orange/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-  </div>
-</div>
+              {/* Profile Image Container */}
+              <div className="relative bg-gradient-to-br from-white to-cream rounded-3xl p-2 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-2 hover:rotate-1 max-w-[320px] mx-auto">
+                <div className="rounded-2xl overflow-hidden relative group">
+                  <img
+                    src={profileImage}
+                    alt="Keerthi Priya Pondra - Data Scientist"
+                    className="w-full h-[380px] object-cover object-center group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-orange/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+              </div>
 
 
-                {/* Floating Tech Icons */}
+              {/* Floating Tech Icons */}
 
-               <div className="absolute -top-2 left-2 bg-white rounded-full p-2 shadow-lg animate-float">
-    <span className="text-brand-orange-bright font-bold text-xs">
-      Azure
-    </span>
-  </div>
-  <div className="absolute -bottom-2 -right-2 bg-white rounded-full p-2 shadow-lg animate-float-reverse">
-    <span className="text-brand-orange-bright font-bold text-xs">
-      Kubernetes
-    </span>
-  </div>
-</div>
+              <div className="absolute -top-2 left-2 bg-white rounded-full p-2 shadow-lg animate-float">
+                <span className="text-brand-orange-bright font-bold text-xs">
+                  Python
+                </span>
+              </div>
+              <div className="absolute -bottom-2 -right-2 bg-white rounded-full p-2 shadow-lg animate-float-reverse">
+                <span className="text-brand-orange-bright font-bold text-xs">
+                  ML
+                </span>
+              </div>
             </div>
           </div>
         </div>
-      
+      </div>
+
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">

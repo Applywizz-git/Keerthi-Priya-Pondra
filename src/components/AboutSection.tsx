@@ -340,10 +340,10 @@ import { Code2, Database, Server, Award, Coffee, Lightbulb } from "lucide-react"
 
 const AboutSection = () => {
   const highlights = [
-    { icon: Code2, text: "3+ Years Cloud & DevOps Experience", color: "brand-orange-bright" },
-    { icon: Database, text: "Azure, AWS, Terraform, Kubernetes", color: "brand-purple" },
-    { icon: Server, text: "CI/CD & Infrastructure as Code", color: "golden" },
-    { icon: Award, text: "HIPAA & SOX Compliance Expert", color: "brand-orange" }
+    { icon: Code2, text: "2+ Years Data Science Experience", color: "brand-orange-bright" },
+    { icon: Database, text: "Python, SQL, Pandas, Scikit-learn", color: "brand-purple" },
+    { icon: Server, text: "ML Models & Feature Engineering", color: "golden" },
+    { icon: Award, text: "Power BI & Tableau Expert", color: "brand-orange" }
   ];
 
   return (
@@ -389,38 +389,33 @@ const AboutSection = () => {
               <p className="animate-fade-in">
                 As a{" "}
                 <span className="text-brand-orange-bright font-semibold">
-                  Cloud & DevOps Engineer
+                  Data Scientist
                 </span>{" "}
                 with{" "}
                 <span className="text-brand-orange-bright font-semibold">
-                  3+ years of experience
+                  2+ years of experience
                 </span>
-                , I bring expertise in automating and securing multi-cloud
-                environments across healthcare and financial domains.
+                , I bring expertise in exploratory analysis, data preparation, and building machine learning models for classification and regression tasks.
               </p>
 
               <p className="animate-fade-in" style={{ animationDelay: "0.2s" }}>
                 My expertise spans{" "}
                 <span className="text-brand-orange-bright font-semibold">
-                  Azure, AWS, Terraform, Kubernetes, and CI/CD automation
+                  Python, SQL, Pandas, Scikit-learn, and Machine Learning
                 </span>{" "}
                 along with{" "}
                 <span className="text-brand-orange-bright font-semibold">
-                  DevSecOps practices and compliance frameworks
+                  Power BI, Tableau, and statistical analysis
                 </span>
-                . I specialize in building scalable Infrastructure as Code,
-                implementing secure cloud architectures, and creating
-                monitoring solutions that drive operational excellence.
+                . I specialize in feature engineering, model development, and creating data-driven insights that support operational and retention-focused decisions.
               </p>
 
               <p className="animate-fade-in" style={{ animationDelay: "0.4s" }}>
                 I'm passionate about{" "}
                 <span className="text-purple-700 font-semibold">
-                  cloud modernization and continuous delivery
+                  transforming data into actionable insights
                 </span>
-                , ensuring HIPAA and SOX compliance, and delivering
-                cost-efficient solutions that enable teams to deploy with
-                confidence and speed.
+                , building predictive models, and delivering solutions that enable data-driven decision-making and business growth.
               </p>
             </div>
 
@@ -457,10 +452,10 @@ const AboutSection = () => {
                 <div className="text-center">
                   <Coffee className="w-12 h-12 text-brand-orange-bright mx-auto mb-4" />
                   <h3 className="text-2xl font-bold text-foreground mb-2">
-                    Cloud & DevOps Philosophy
+                    Data Science Philosophy
                   </h3>
                   <p className="text-muted-foreground">
-                    Secure, Scalable, Automated
+                    Accurate, Insightful, Impactful
                   </p>
                 </div>
 
@@ -468,7 +463,7 @@ const AboutSection = () => {
                 <div className="grid grid-cols-2 gap-6">
                   <div className="text-center group">
                     <div className="text-3xl font-bold text-brand-orange-bright mb-1 group-hover:scale-110 transition-transform">
-                      3+
+                      2+
                     </div>
                     <div className="text-sm text-muted-foreground">
                       Years Experience
@@ -476,10 +471,10 @@ const AboutSection = () => {
                   </div>
                   <div className="text-center group">
                     <div className="text-3xl font-bold text-brand-orange-bright mb-1 group-hover:scale-110 transition-transform">
-                      10+
+                      5+
                     </div>
                     <div className="text-sm text-muted-foreground">
-                      Cloud Projects
+                      ML Projects
                     </div>
                   </div>
                   <div className="text-center group">
@@ -503,10 +498,10 @@ const AboutSection = () => {
                 <div className="bg-gradient-to-r from-brand-orange-bright/10 to-brand-purple/10 rounded-2xl p-4 text-center border border-brand-orange-bright/20">
                   <Lightbulb className="w-6 h-6 text-brand-orange-bright mx-auto mb-2" />
                   <div className="text-sm font-medium">
-                    Cloud-First Innovator
+                    Data-Driven Innovator
                   </div>
                   <div className="text-xs text-muted-foreground mt-1">
-                    Automating infrastructure, ensuring compliance
+                    Building models, delivering insights
                   </div>
                 </div>
               </div>

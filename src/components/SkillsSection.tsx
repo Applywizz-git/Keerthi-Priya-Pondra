@@ -135,7 +135,7 @@
 //             >
 //               {/* 3D Background Effect */}
 //               <div className="absolute inset-0 bg-gradient-to-br from-brand-orange-bright/5 to-brand-purple/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              
+
 //               {/* Skill Content */}
 //               <div className="relative z-10">
 //                 <div className="flex items-center justify-between mb-4">
@@ -161,7 +161,7 @@
 //                       <div className="absolute right-0 top-0 w-2 h-full bg-white/50 rounded-full"></div>
 //                     </div>
 //                   </div>
-                  
+
 //                   {/* Glowing Effect */}
 //                   <div 
 //                     className="absolute top-0 left-0 h-3 bg-brand-orange-bright rounded-full opacity-30 blur-sm transition-all duration-1000"
@@ -520,7 +520,7 @@ const SkillsSection = () => {
     ml: {
       title: "Machine Learning & Analytics",
       icon: Brain,
-      color: "golden",
+      color: "brand-orange-bright",
       skills: [
         { name: "Machine Learning", level: 85, icon: "🤖" },
         { name: "Fraud/Risk Models", level: 90, icon: "🛡️" },
@@ -625,11 +625,10 @@ const SkillsSection = () => {
               <button
                 key={key}
                 onClick={() => setActiveCategory(key)}
-                className={`group relative px-6 py-3 rounded-2xl font-medium transition-all duration-300 transform hover:scale-105 ${
-                  activeCategory === key
-                    ? `bg-${category.color} text-white shadow-lg`
-                    : "bg-card hover:bg-card/80 text-muted-foreground hover:text-foreground"
-                }`}
+                className={`group relative px-6 py-3 rounded-2xl font-medium transition-all duration-300 transform hover:scale-105 ${activeCategory === key
+                  ? `bg-${category.color} text-white shadow-lg`
+                  : "bg-card hover:bg-card/80 text-muted-foreground hover:text-foreground"
+                  }`}
               >
                 <div className="flex items-center gap-2">
                   <Icon className="w-5 h-5" />
@@ -705,16 +704,7 @@ const SkillsSection = () => {
           </div>
         </div> */}
 
-        {/* Highlight footer (kept) */}
-        <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-4 bg-gradient-to-r from-brand-orange-bright/10 to-brand-purple/10 rounded-2xl px-8 py-4 border border-brand-orange-bright/20">
-            <Zap className="w-6 h-6 text-brand-orange-bright" />
-            <span className="text-lg font-medium">
-              <span className="text-brand-orange-bright font-bold">5+ Years</span> in Data & Analytics
-            </span>
-            <Code2 className="w-6 h-6 text-brand-orange-bright" />
-          </div>
-        </div>
+
       </div>
     </section>
   );

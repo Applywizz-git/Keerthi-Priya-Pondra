@@ -1,5 +1,3 @@
-
-
 import { useState } from "react";
 import { Eye, Code, Database, Cloud, Briefcase } from "lucide-react";
 import { Badge } from "./ui/badge";
@@ -10,32 +8,41 @@ const ProjectsSection = () => {
   const projects = [
     {
       id: 1,
-      title: "Cloud-Based Risk & Fraud Analytics Platform",
+      title: "Airbnb Price Prediction",
       description:
-        "Built a risk and fraud detection pipeline that collected and analyzed financial transactions in real time using Azure Data Factory, Databricks, and AWS Lambda, helping the analytics team flag anomalies faster.",
-      category: "cloud",
-      technologies: ["Azure Data Factory", "Databricks", "AWS Lambda", "Terraform", "Azure DevOps", "Grafana", "CloudWatch"],
-      imageUrl: "/cloud-fraud-analytics.svg",
-      highlights: ["Real-time Analytics", "70% Faster Setup", "30% Faster Detection"],
+        "Merged and cleaned 48K+ listings using SQL and Pandas to create a consistent dataset for regional and seasonal price analysis. Performed EDA and statistical checks with Seaborn and Matplotlib to identify feature relationships for regression modeling.",
+      category: "ml",
+      technologies: ["Python", "Pandas", "SQL", "Seaborn", "Matplotlib", "Scikit-learn", "Power BI"],
+      imageUrl: "/airbnb-project.svg",
+      highlights: ["48K+ Listings", "32% RMSE Reduction", "Regional Analysis"],
       featured: true
     },
     {
       id: 2,
-      title: "Cloud-Native Patient Data Integration System",
+      title: "Titanic Survival Prediction",
       description:
-        "Designed a secure data processing workflow using Azure Functions, Event Grid, and Blob Storage to bring together patient information from EHR and wearable IoT devices in near real time with full HIPAA compliance.",
-      category: "devsecops",
-      technologies: ["Azure Functions", "Event Grid", "Blob Storage", "Azure Key Vault", "AKS", "GitHub Actions", "RBAC"],
-      imageUrl: "/patient-data-integration.svg",
-      highlights: ["99.9% Uptime", "HIPAA Compliant", "Automated Encryption"],
+        "Analyzed passenger attributes with Pandas and Seaborn and engineered features like title and family groups to improve inputs for classification models. Built preprocessing steps for encoding, scaling, and imputation and trained Logistic Regression, Random Forest, and SVM models with GridSearchCV, achieving 86% accuracy.",
+      category: "ml",
+      technologies: ["Python", "Pandas", "Seaborn", "Scikit-learn", "GridSearchCV", "Jupyter Notebook"],
+      imageUrl: "/titanic-project.svg",
+      highlights: ["86% Accuracy", "Feature Engineering", "Multiple ML Models"],
       featured: true
+    },
+    {
+      id: 3,
+      title: "Customer Churn Prediction",
+      description:
+        "Merged usage, account history, and demographic data using SQL and Pandas and performed structured EDA with statistical checks to identify churn related patterns. Built preprocessing steps for encoding, feature creation, and imbalance handling and trained Logistic Regression, Random Forest, and XGBoost models with GridSearchCV, achieving 89% accuracy and improved recall.",
+      category: "ml",
+      technologies: ["Python", "Pandas", "SQL", "XGBoost", "Random Forest", "Power BI", "GridSearchCV"],
+      imageUrl: "/churn-project.svg",
+      highlights: ["89% Accuracy", "Imbalance Handling", "Power BI Dashboard"],
+      featured: false
     }
   ];
 
   const filters = [
-    { key: "all", label: "All Projects", icon: Code },
-    { key: "cloud", label: "Cloud Infrastructure", icon: Cloud },
-    { key: "devsecops", label: "DevSecOps", icon: Briefcase }
+    { key: "all", label: "All Projects", icon: Code }
   ];
 
   const filteredProjects =
@@ -71,7 +78,7 @@ const ProjectsSection = () => {
             <span className="bg-gradient-text bg-clip-text text-transparent">Featured Projects</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Showcasing cloud infrastructure automation, DevSecOps practices, and secure multi-cloud solutions.
+            Showcasing machine learning models, data analysis, and predictive analytics solutions.
           </p>
         </div>
 
